@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<script>
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  window.scrollTo(0, 0);
+</script>
+<title>jammy — halal dry-aged smash burgers, coming to toronto</title>
+<meta name="description" content="jammy is a halal dry-aged smash burger concept coming to toronto. be first in line." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,144,300;0,144,600;0,144,900;1,144,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<main>
+
+  <section class="hero" id="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <h1 class="hero-word" aria-label="jammy">
+        <span>jammy</span>
+      </h1>
+    </div>
+    <div class="scroll-cue">
+      <span>scroll</span>
+      <i></i>
+    </div>
+  </section>
+
+  <section class="tagline-section" id="tagline">
+    <p class="tagline">
+      <span class="line-wrap"><span class="line">halal dry-aged smash burgers.</span></span>
+      <span class="line-wrap"><span class="line accent">coming to toronto.</span></span>
+    </p>
+  </section>
+
+  <section class="signup-section" id="signup">
+    <div class="signup-inner">
+      <span class="eyebrow reveal-up">jammy · toronto</span>
+      <h2 class="signup-heading reveal-up">be first in line</h2>
+
+      <form class="signup-form reveal-up" id="signupForm" novalidate>
+        <div class="input-wrap">
+          <input
+            type="email"
+            id="emailInput"
+            name="email"
+            placeholder="your email"
+            autocomplete="email"
+            required
+          />
+          <span class="input-line"></span>
+        </div>
+        <button type="submit" id="submitBtn">
+          <span class="btn-label">notify me</span>
+        </button>
+      </form>
+
+      <div class="success-message" id="successMessage" hidden>
+        <span class="success-mark" aria-hidden="true"></span>
+        <p>you're on the list. see you soon.</p>
+        <span class="success-eyebrow">jammy will be in touch</span>
+      </div>
+
+      <p class="fine-print reveal-up">no spam. just the smell of caramelized onions.</p>
+    </div>
+
+    <footer class="footer">
+      <span>jammy</span>
+      <span>toronto, 2026</span>
+    </footer>
+  </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
